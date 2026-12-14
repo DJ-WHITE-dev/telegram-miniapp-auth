@@ -1,0 +1,24 @@
+{
+  "name": "telegram-miniapp-auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Server-side sign-in for Telegram Mini Apps: initData verification, replay protection and session tokens",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "fastify": "^5.2.0",
+    "jose": "^5.9.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
